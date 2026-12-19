@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bomb-ddos-messenger-relay
+    runtime: python
+    plan: free
+    rootDir: relay
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python server.py"
+    healthCheckPath: /
